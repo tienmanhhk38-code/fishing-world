@@ -6,11 +6,13 @@ import {
 import { GLTFExporter } from "three/examples/jsm/exporters/GLTFExporter.js";
 import { SPECIES, type Species } from "@fishing/shared";
 import { createFreshwaterFish } from "./freshwater-author";
+import { createSeaFish } from "./sea-author";
 export const FISH_ASSET_IDS = SPECIES.map((s) => s.model);
 // X axis faces right; a continuous ring surface, skinned together with every fin.
 export function createFish(id: string) {
   const source = SPECIES.find((s) => s.model === id)!;
   if (source?.area === "village") return createFreshwaterFish(source.id);
+  if (source?.area === "beach") return createSeaFish(source.id);
   const originalShapes: Record<string, Species["shape"]> = {
     anchovy: "long",
     herring: "slim",

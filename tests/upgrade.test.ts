@@ -164,7 +164,7 @@ describe("island experience upgrade", () => {
     expect(isLargeFish(9990)).toBe(false);
     expect(isLargeFish(10000)).toBe(true);
   });
-  it("ships sea extras within five MB and the freshwater set within 32 MB", () => {
+  it("ships sea assets within 52 MB and the freshwater set within 32 MB", () => {
     let bytes = 0,
       freshwaterBytes = 0;
     for (const s of SPECIES) {
@@ -179,14 +179,14 @@ describe("island experience upgrade", () => {
       );
       if (s.area === "village")
         freshwaterBytes += glb.length + thumbnail.length;
-      else if (s.model.startsWith("fish_extra_")) bytes += glb.length;
+      else bytes += glb.length + thumbnail.length;
       expect(
         readFileSync(new URL(`thumbnails/${s.model}.png`, root))
           .subarray(1, 4)
           .toString(),
       ).toBe("PNG");
     }
-    expect(bytes).toBeLessThan(5_000_000);
+    expect(bytes).toBeLessThanOrEqual(52_000_000);
     expect(freshwaterBytes).toBeLessThanOrEqual(32_000_000);
   });
 });

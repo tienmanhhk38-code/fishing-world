@@ -28,7 +28,7 @@ try {
       async (id) => (await import("/src/art/fish-author.ts")).exportFish(id),
       id,
     );
-    await writeFile(
+    await writeWithRetry(
       new URL(`models/${id}.glb`, root),
       Buffer.from(base64, "base64"),
     );
@@ -44,7 +44,7 @@ try {
     const png = await page
       .locator("canvas")
       .evaluate((c) => c.toDataURL("image/png").split(",")[1]);
-    await writeFile(
+    await writeWithRetry(
       new URL(`thumbnails/${id}.png`, root),
       Buffer.from(png, "base64"),
     );
@@ -59,7 +59,7 @@ try {
       thumbnail: `thumbnails/${id}.png`,
       source: doc.nodes.some((node) => node.extras?.author === "freshwater-v1")
         ? "apps/client/src/art/freshwater-author.ts"
-        : "apps/client/src/art/fish-author.ts",
+        : doc.nodes.some((node) => node.extras?.author === "sea-v1") ? "apps/client/src/art/sea-author.ts" : doc.nodes.some((node) => node.extras?.author === "sea-v1") ? "apps/client/src/art/sea-author.ts" : "apps/client/src/art/fish-author.ts",
       status: "rigged_lod",
       gltf_up_axis: "Y",
       materials: doc.materials.length,
@@ -78,8 +78,10 @@ try {
     else manifest.assets[previous] = entry;
   }
   manifest.asset_count = manifest.assets.length;
-  await writeFile(manifestUrl, JSON.stringify(manifest, null, 2) + "\n");
+  await writeWithRetry(manifestUrl, JSON.stringify(manifest, null, 2) + "\n");
   console.log(`Exported ${ids.length} fish models and thumbnails.`);
 } finally {
   await browser.close();
 }
+
+async function writeWithRetry(path, data) { for(let attempt=0;;attempt++){try{return await writeFile(path,data);}catch(error){if(attempt>=5)throw error;await new Promise(resolve=>setTimeout(resolve,200*(attempt+1)));}}}

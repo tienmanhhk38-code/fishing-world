@@ -5,10 +5,10 @@ import guides from "../apps/client/src/art/freshwater-guides.json";
 import { fishAssetVersion } from "../apps/client/src/fish-asset-version";
 
 describe("reference-authored freshwater assets", () => {
-  it("refreshes cached freshwater art without changing sea or environment URLs", () => {
+  it("refreshes cached freshwater art and sea art without changing environment URLs", () => {
     for (const s of SPECIES)
       expect(fishAssetVersion(s.model)).toBe(
-        s.area === "village" ? "?v=freshwater-v1" : "",
+        s.area === "village" ? "?v=freshwater-v2" : "?v=sea-v2",
       );
     expect(fishAssetVersion("dock_straight_2x3m")).toBe("");
   });

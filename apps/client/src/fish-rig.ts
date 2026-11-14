@@ -19,7 +19,7 @@ export function poseFishBones(
         Math.sin((timeMs - startedAt) * 0.007 + seed) *
         (reduced ? 0.025 : 0.12) *
         b.userData.fishFin;
-    else if (i > 0) b.rotation[mammal ? "z" : "y"] = angles[i] ?? 0;
+    else if (i > 0) b.rotation[mammal ? "z" : "y"] = (angles[i] ?? 0) * Number(b.userData.fishAmplitude ?? 1);
   }
 }
 export function setFishLod(root: T.Object3D, low: boolean) {

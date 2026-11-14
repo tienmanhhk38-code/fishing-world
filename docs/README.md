@@ -16,6 +16,7 @@
 | [DEPLOYMENT](DEPLOYMENT.md) | Docker/VPS, backup/restore và harness beta |
 | [PLAYTEST](PLAYTEST.md) | Hạng mục cần người chơi và thiết bị thật nghiệm thu |
 | [FRESHWATER-MODELS](FRESHWATER-MODELS.md) | Nguồn dựng, ảnh tham chiếu và QA 15 model cá nước ngọt |
+| [SEA-MODELS](SEA-MODELS.md) | Nguồn dựng, QA và các tiêu chí còn chưa đạt của 25 model cá biển |
 
 ## Công nghệ
 

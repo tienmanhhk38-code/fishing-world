@@ -231,7 +231,7 @@ function makeSurface(id: string, g: Guide, p: Paint) {
       colorIndex = patchColors.length;
       patchColors.push(rgb(patch.color));
     }
-    pc.fillStyle = `rgb(${colorIndex + 1},0,0)`;
+    pc.fillStyle = patch.color;
     pc.beginPath();
     patch.outline.forEach(([u, v], i) =>
       i
@@ -241,15 +241,20 @@ function makeSurface(id: string, g: Guide, p: Paint) {
     pc.closePath();
     pc.fill();
   }
+  const softened = document.createElement("canvas");
+  softened.width = softened.height = size;
+  const soft = softened.getContext("2d")!;
+  soft.filter = "blur(1.5px)";
+  soft.drawImage(patchCanvas, 0, 0);
   const traced = !!g.pigmentPatches?.length,
-    patchPixels = pc.getImageData(0, 0, size, size).data;
+    patchPixels = soft.getImageData(0, 0, size, size).data;
   const patchAt = (u: number, v: number, c: number[]) => {
     const x = T.MathUtils.clamp(Math.floor(u * size), 0, size - 1),
       y = T.MathUtils.clamp(Math.floor((v / ratio) * size), 0, size - 1),
       i = (y * size + x) * 4;
-    return patchPixels[i + 3] && patchColors[patchPixels[i] - 1]
-      ? mix(c, patchColors[patchPixels[i] - 1], patchPixels[i + 3] / 255)
-      : c;
+    if (!patchPixels[i+3]) return c;
+    const pigment = new T.Color().setRGB(patchPixels[i]/255, patchPixels[i+1]/255, patchPixels[i+2]/255, T.SRGBColorSpace);
+    return mix(c, [pigment.r,pigment.g,pigment.b], patchPixels[i+3]/255);
   };
   function pigment(u: number, v: number) {
     const [top, bottom] = frame(g, u),
@@ -411,7 +416,7 @@ function makeSurface(id: string, g: Guide, p: Paint) {
   map.colorSpace = T.SRGBColorSpace;
   map.name = `${id}-pigment`;
   const reducedNormal = document.createElement("canvas");
-  const normalSize = id === "crucian" ? 384 : 512;
+  const normalSize = 384;
   reducedNormal.width = reducedNormal.height = normalSize;
   reducedNormal
     .getContext("2d")!
@@ -428,8 +433,8 @@ function makeSurface(id: string, g: Guide, p: Paint) {
     map,
     normalMap,
     roughnessMap,
-    normalScale: new T.Vector2(0.65, 0.65),
-    roughness: 0.8,
+    normalScale: new T.Vector2(0.45, 0.45),
+    roughness: 0.68,
     metalness: 0.02,
     vertexColors: true,
   });
@@ -623,7 +628,7 @@ export function createFreshwaterFish(id: string) {
       cache.set(key, i);
       return i;
     };
-    const nx = low ? 38 : 96,
+    const nx = low ? 38 : ["perch", "crucian", "tilapia"].includes(id) ? 86 : 100,
       ny = Math.max(12, Math.round(nx * ratio));
     type P = [number, number];
     const triangle = (ps: P[]) => {
@@ -699,9 +704,9 @@ export function createFreshwaterFish(id: string) {
       add(
         new T.TubeGeometry(
           new T.CatmullRomCurve3(points),
-          low ? 4 : 10,
+          low ? 4 : 14,
           radius,
-          low ? 4 : 6,
+          low ? 4 : 8,
           false,
         ),
         fin,
@@ -752,7 +757,7 @@ export function createFreshwaterFish(id: string) {
       const [eu, ev, er] = g.eye,
         ez = (depth(g, p, eu, ev) + er * 0.1) * sign,
         ep = world(eu, ev, ez),
-        eye = new T.SphereGeometry(er * S, low ? 8 : 16, low ? 6 : 12);
+        eye = new T.SphereGeometry(er * S, low ? 8 : 24, low ? 6 : 16);
       eye.scale(1, 1, 0.48);
       eye.translate(ep.x, ep.y, ep.z);
       add(eye, eyeMat, "#ffffff", "head");
@@ -809,7 +814,7 @@ export function createFreshwaterFish(id: string) {
         bevelThickness: 0.003,
         bevelSize: 0.003,
         bevelSegments: 1,
-        curveSegments: low ? 3 : 8,
+        curveSegments: low ? 3 : 10,
         steps: 1,
       });
       const finY = id === "sturgeon" ? 1 : 1.3;

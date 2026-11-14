@@ -54,7 +54,7 @@ Object.assign(window, {
     camera.top = span / 2;
     camera.bottom = -span / 2;
     camera.position.set(portrait ? 0.5 : 1.5, portrait ? 0.7 : 0.8, 5);
-    const freshwater = SPECIES.find((s) => s.model === id)?.area === "village";
+    const freshwater = !!SPECIES.find((s) => s.model === id);
     if (freshwater) camera.position.set(0, 0, -5);
     sun.position.z = freshwater ? -6 : 6;
     camera.lookAt(0, portrait ? 0.42 : 0, 0);

@@ -1,7 +1,7 @@
 {
   "pack": "Fishing World 3D prototype v1",
   "source": "Original procedural meshes, generated with Blender; no third-party models or textures",
-  "asset_count": 51,
+  "asset_count": 64,
   "assets": [
     {
       "id": "island_base",
@@ -307,91 +307,67 @@
       "id": "fish_concept_01",
       "category": "fish",
       "file": "models/fish_concept_01.glb",
-      "triangles": 312,
-      "materials": 4,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_01.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        0.987,
-        0.6,
-        0.371
-      ]
+      "materials": 4,
+      "triangles": 16332
     },
     {
       "id": "fish_concept_02",
       "category": "fish",
       "file": "models/fish_concept_02.glb",
-      "triangles": 312,
-      "materials": 4,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_02.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        1.293,
-        0.6,
-        0.609
-      ]
+      "materials": 4,
+      "triangles": 16438
     },
     {
       "id": "fish_concept_03",
       "category": "fish",
       "file": "models/fish_concept_03.glb",
-      "triangles": 312,
-      "materials": 4,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_03.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        1.528,
-        0.6,
-        0.398
-      ]
+      "materials": 4,
+      "triangles": 15962
     },
     {
       "id": "fish_concept_04",
       "category": "fish",
       "file": "models/fish_concept_04.glb",
-      "triangles": 472,
-      "materials": 5,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_04.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        0.893,
-        0.6,
-        0.663
-      ]
+      "materials": 4,
+      "triangles": 17152
     },
     {
       "id": "fish_concept_05",
       "category": "fish",
       "file": "models/fish_concept_05.glb",
-      "triangles": 312,
-      "materials": 4,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_05.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        1.646,
-        0.6,
-        0.557
-      ]
+      "materials": 4,
+      "triangles": 11762
     },
     {
       "id": "fish_concept_06",
       "category": "fish",
       "file": "models/fish_concept_06.glb",
-      "triangles": 312,
-      "materials": 4,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_06.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        0.987,
-        0.6,
-        0.371
-      ]
+      "materials": 4,
+      "triangles": 14912
     },
     {
       "id": "fish_concept_07",
@@ -402,7 +378,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 21670
+      "triangles": 21310
     },
     {
       "id": "fish_concept_08",
@@ -413,7 +389,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 23158
+      "triangles": 22726
     },
     {
       "id": "fish_concept_09",
@@ -424,7 +400,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 18260
+      "triangles": 21460
     },
     {
       "id": "fish_concept_10",
@@ -435,22 +411,18 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 18520
+      "triangles": 21974
     },
     {
       "id": "fish_concept_11",
       "category": "fish",
       "file": "models/fish_concept_11.glb",
-      "triangles": 312,
-      "materials": 4,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_11.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        0.987,
-        0.6,
-        0.371
-      ]
+      "materials": 4,
+      "triangles": 15622
     },
     {
       "id": "fish_concept_12",
@@ -461,7 +433,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 16718
+      "triangles": 19986
     },
     {
       "id": "fish_concept_13",
@@ -472,37 +444,29 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 17486
+      "triangles": 21264
     },
     {
       "id": "fish_concept_14",
       "category": "fish",
       "file": "models/fish_concept_14.glb",
-      "triangles": 472,
-      "materials": 5,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_14.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        0.893,
-        0.6,
-        0.663
-      ]
+      "materials": 4,
+      "triangles": 16588
     },
     {
       "id": "fish_concept_15",
       "category": "fish",
       "file": "models/fish_concept_15.glb",
-      "triangles": 312,
-      "materials": 4,
-      "status": "concept_species_unassigned",
+      "thumbnail": "thumbnails/fish_concept_15.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
       "gltf_up_axis": "Y",
-      "meters": true,
-      "dimensions_blender_xyz": [
-        1.646,
-        0.6,
-        0.557
-      ]
+      "materials": 4,
+      "triangles": 16420
     },
     {
       "id": "chibi_fisher_blockout",
@@ -573,7 +537,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 14172
+      "triangles": 17028
     },
     {
       "id": "fish_extra_sturgeon",
@@ -584,40 +548,40 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 15048
+      "triangles": 18276
     },
     {
       "id": "fish_extra_amberjack",
       "category": "fish",
       "file": "models/fish_extra_amberjack.glb",
       "thumbnail": "thumbnails/fish_extra_amberjack.png",
-      "source": "apps/client/src/art/fish-author.ts",
+      "source": "apps/client/src/art/sea-author.ts",
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 1904
+      "triangles": 15472
     },
     {
       "id": "fish_extra_bluefin_tuna",
       "category": "fish",
       "file": "models/fish_extra_bluefin_tuna.glb",
       "thumbnail": "thumbnails/fish_extra_bluefin_tuna.png",
-      "source": "apps/client/src/art/fish-author.ts",
+      "source": "apps/client/src/art/sea-author.ts",
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 1904
+      "triangles": 15940
     },
     {
       "id": "fish_extra_oarfish",
       "category": "fish",
       "file": "models/fish_extra_oarfish.glb",
       "thumbnail": "thumbnails/fish_extra_oarfish.png",
-      "source": "apps/client/src/art/fish-author.ts",
+      "source": "apps/client/src/art/sea-author.ts",
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 1904
+      "triangles": 11444
     },
     {
       "id": "fish_extra_tilapia",
@@ -628,7 +592,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 21862
+      "triangles": 21426
     },
     {
       "id": "fish_extra_grasscarp",
@@ -639,7 +603,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 16394
+      "triangles": 19606
     },
     {
       "id": "fish_extra_bigheadcarp",
@@ -650,7 +614,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 17432
+      "triangles": 20608
     },
     {
       "id": "fish_extra_blackcarp",
@@ -661,7 +625,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 16478
+      "triangles": 19630
     },
     {
       "id": "fish_extra_snakehead",
@@ -672,7 +636,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 16160
+      "triangles": 19174
     },
     {
       "id": "fish_extra_giantcatfish",
@@ -683,7 +647,7 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 17458
+      "triangles": 20392
     },
     {
       "id": "fish_extra_arapaima",
@@ -694,7 +658,150 @@
       "status": "rigged_lod",
       "gltf_up_axis": "Y",
       "materials": 4,
-      "triangles": 15168
+      "triangles": 18086
+    },
+    {
+      "id": "fish_extra_sardine",
+      "category": "fish",
+      "file": "models/fish_extra_sardine.glb",
+      "thumbnail": "thumbnails/fish_extra_sardine.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 14348
+    },
+    {
+      "id": "fish_extra_whiting",
+      "category": "fish",
+      "file": "models/fish_extra_whiting.glb",
+      "thumbnail": "thumbnails/fish_extra_whiting.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 14160
+    },
+    {
+      "id": "fish_extra_snapper",
+      "category": "fish",
+      "file": "models/fish_extra_snapper.glb",
+      "thumbnail": "thumbnails/fish_extra_snapper.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 16064
+    },
+    {
+      "id": "fish_extra_grouper",
+      "category": "fish",
+      "file": "models/fish_extra_grouper.glb",
+      "thumbnail": "thumbnails/fish_extra_grouper.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 15678
+    },
+    {
+      "id": "fish_extra_barracuda",
+      "category": "fish",
+      "file": "models/fish_extra_barracuda.glb",
+      "thumbnail": "thumbnails/fish_extra_barracuda.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 13100
+    },
+    {
+      "id": "fish_extra_wahoo",
+      "category": "fish",
+      "file": "models/fish_extra_wahoo.glb",
+      "thumbnail": "thumbnails/fish_extra_wahoo.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 12356
+    },
+    {
+      "id": "fish_extra_swordfish",
+      "category": "fish",
+      "file": "models/fish_extra_swordfish.glb",
+      "thumbnail": "thumbnails/fish_extra_swordfish.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 11204
+    },
+    {
+      "id": "fish_extra_marlin",
+      "category": "fish",
+      "file": "models/fish_extra_marlin.glb",
+      "thumbnail": "thumbnails/fish_extra_marlin.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 13160
+    },
+    {
+      "id": "fish_extra_pink_dolphin",
+      "category": "fish",
+      "file": "models/fish_extra_pink_dolphin.glb",
+      "thumbnail": "thumbnails/fish_extra_pink_dolphin.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 13842
+    },
+    {
+      "id": "fish_extra_orca",
+      "category": "fish",
+      "file": "models/fish_extra_orca.glb",
+      "thumbnail": "thumbnails/fish_extra_orca.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 14440
+    },
+    {
+      "id": "fish_extra_sperm_whale",
+      "category": "fish",
+      "file": "models/fish_extra_sperm_whale.glb",
+      "thumbnail": "thumbnails/fish_extra_sperm_whale.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 14756
+    },
+    {
+      "id": "fish_extra_great_white_shark",
+      "category": "fish",
+      "file": "models/fish_extra_great_white_shark.glb",
+      "thumbnail": "thumbnails/fish_extra_great_white_shark.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 16230
+    },
+    {
+      "id": "fish_extra_megalodon",
+      "category": "fish",
+      "file": "models/fish_extra_megalodon.glb",
+      "thumbnail": "thumbnails/fish_extra_megalodon.png",
+      "source": "apps/client/src/art/sea-author.ts",
+      "status": "rigged_lod",
+      "gltf_up_axis": "Y",
+      "materials": 4,
+      "triangles": 15864
     }
   ]
 }

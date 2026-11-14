@@ -5,4 +5,4 @@ const freshwater = new Set(
 );
 // Keep public filenames and sea asset URLs intact while replacing cached old art.
 export const fishAssetVersion = (model: string) =>
-  freshwater.has(model) ? "?v=freshwater-v1" : "";
+  freshwater.has(model) ? "?v=freshwater-v2" : SPECIES.some((s) => s.model === model && s.area === "beach") ? "?v=sea-v2" : "";

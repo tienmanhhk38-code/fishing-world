@@ -3,7 +3,7 @@ import { mkdir, writeFile, readFile, copyFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { createHash } from "node:crypto";
 const base = process.env.PREVIEW_BASE_URL ?? "http://127.0.0.1:5173";
-const out = ".local/freshwater-v1";
+const out = process.env.FRESHWATER_QA_ROOT ?? ".local/freshwater-v1";
 await mkdir(out, { recursive: true });
 const browser = await chromium.launch({
   args: ["--use-angle=d3d11", "--use-gl=angle"],

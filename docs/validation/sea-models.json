@@ -1,0 +1,1829 @@
+{
+  "at": "2026-11-14T14:42:32.096Z",
+  "metrics": [
+    {
+      "id": "mackerel",
+      "length": 1.8054220833778383,
+      "height": 0.6802697605892444,
+      "displayLength": 0.85,
+      "calls": 4,
+      "triangles": 13960,
+      "landmarks": {
+        "eye": [
+          148.113460013485,
+          329.8490638664965
+        ],
+        "mouth": [
+          58.269237795008735,
+          369.54805128407145
+        ],
+        "gill": [
+          256.7633203142162,
+          343.4298691197546
+        ],
+        "pectoral": [
+          283.9257853893989,
+          363.2797901128754
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "herring",
+      "length": 1.810029224395752,
+      "height": 0.6516623550160632,
+      "displayLength": 0.5690180075698441,
+      "calls": 4,
+      "triangles": 13694,
+      "landmarks": {
+        "eye": [
+          142.24668369028075,
+          326.4327392227077
+        ],
+        "mouth": [
+          58.25182835423142,
+          360.652928610987
+        ],
+        "gill": [
+          249.05499861851632,
+          341.98806817569704
+        ],
+        "pectoral": [
+          270.8319477166023,
+          377.24476805807655
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "anchovy",
+      "length": 1.814771429538727,
+      "height": 0.3849721043919859,
+      "displayLength": 0.39453505085708623,
+      "calls": 4,
+      "triangles": 9570,
+      "landmarks": {
+        "eye": [
+          169.91265174673333,
+          323.661077120807
+        ],
+        "mouth": [
+          58.23398310339263,
+          351.8321809047744
+        ],
+        "gill": [
+          270.5238581417734,
+          334.72768920301075
+        ],
+        "pectoral": [
+          287.62749967744026,
+          363.9053896456037
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "mullet",
+      "length": 1.8042522826194765,
+      "height": 0.5572330104327741,
+      "displayLength": 0.85,
+      "calls": 4,
+      "triangles": 12624,
+      "landmarks": {
+        "eye": [
+          143.78594243365401,
+          317.34746397071103
+        ],
+        "mouth": [
+          58.27366913797229,
+          338.48524280667056
+        ],
+        "gill": [
+          242.74929631874653,
+          331.75970251196526
+        ],
+        "pectoral": [
+          264.84823310654957,
+          351.93717851881433
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "clownfish",
+      "length": 1.7999999084472658,
+      "height": 0.9193268923195664,
+      "displayLength": 0.4516298919026097,
+      "calls": 4,
+      "triangles": 14002,
+      "landmarks": {
+        "eye": [
+          167.62798729085225,
+          328.04379708600754
+        ],
+        "mouth": [
+          63.73198200642818,
+          384.0932285082576
+        ],
+        "gill": [
+          257.8534204513836,
+          332.14436872314485
+        ],
+        "pectoral": [
+          319.3714235803511,
+          390.92808599875355
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "seabass",
+      "length": 1.7999999084472658,
+      "height": 0.6430272869914677,
+      "displayLength": 1.0709328924106423,
+      "calls": 4,
+      "triangles": 13212,
+      "landmarks": {
+        "eye": [
+          171.28713033410875,
+          311.9469578040394
+        ],
+        "mouth": [
+          58.479410310697126,
+          360.29324597734444
+        ],
+        "gill": [
+          279.0599929585771,
+          346.1923881172806
+        ],
+        "pectoral": [
+          328.413424040251,
+          351.22810265912454
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "tuna",
+      "length": 1.7988310017585756,
+      "height": 0.7189524063069979,
+      "displayLength": 1.4534795546751924,
+      "calls": 4,
+      "triangles": 14032,
+      "landmarks": {
+        "eye": [
+          162.31885549409233,
+          328.62331752468924
+        ],
+        "mouth": [
+          60.480717380556506,
+          380.67369272941613
+        ],
+        "gill": [
+          267.55091205150507,
+          356.9111174229705
+        ],
+        "pectoral": [
+          302.62826423730934,
+          358.0424235709295
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "butterflyfish",
+      "length": 1.7999999084472658,
+      "height": 1.1900511159271974,
+      "displayLength": 0.5354664462053211,
+      "calls": 4,
+      "triangles": 14892,
+      "landmarks": {
+        "eye": [
+          303.4319941982012,
+          343.3693700671378
+        ],
+        "mouth": [
+          66.3496964252863,
+          419.63365966042596
+        ],
+        "gill": [
+          356.4848540394663,
+          389.7905152853823
+        ],
+        "pectoral": [
+          411.1962853936622,
+          409.68565915444447
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "sunfish",
+      "length": 1.989908477158283,
+      "height": 1.989908477158283,
+      "displayLength": 1.831269486527101,
+      "calls": 4,
+      "triangles": 14388,
+      "landmarks": {
+        "eye": [
+          321.51208110910824,
+          282.3727425260006
+        ],
+        "mouth": [
+          226.81402875849858,
+          316.5694050120089
+        ],
+        "gill": [
+          397.7968242947028,
+          328.40679077929445
+        ],
+        "pectoral": [
+          407.003737324129,
+          320.51485567187916
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "sardine",
+      "length": 1.8025134959220888,
+      "height": 0.5748118039963156,
+      "displayLength": 0.5527513649118395,
+      "calls": 4,
+      "triangles": 12140,
+      "landmarks": {
+        "eye": [
+          138.87629633948256,
+          313.91683680457567
+        ],
+        "mouth": [
+          58.28026812660538,
+          338.4012185699681
+        ],
+        "gill": [
+          244.97699588476317,
+          331.2600475485149
+        ],
+        "pectoral": [
+          264.3607857627243,
+          358.80529801494015
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "whiting",
+      "length": 1.8039434113502504,
+      "height": 0.5593643145438651,
+      "displayLength": 0.696423080010549,
+      "calls": 4,
+      "triangles": 11936,
+      "landmarks": {
+        "eye": [
+          161.70253916681853,
+          336.6256488116652
+        ],
+        "mouth": [
+          58.27484120701332,
+          363.47767895427694
+        ],
+        "gill": [
+          250.2134879319081,
+          345.57689570530044
+        ],
+        "pectoral": [
+          281.04251960857334,
+          361.4883229181031
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "snapper",
+      "length": 1.7982325711250307,
+      "height": 0.6732390572234919,
+      "displayLength": 1.1973102370581257,
+      "calls": 4,
+      "triangles": 13692,
+      "landmarks": {
+        "eye": [
+          168.52295693511164,
+          314.96375848283617
+        ],
+        "mouth": [
+          58.88015527041617,
+          363.93069650356927
+        ],
+        "gill": [
+          281.36003793557927,
+          329.8669634418377
+        ],
+        "pectoral": [
+          317.55329055449226,
+          364.99545628216
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "grouper",
+      "length": 1.8012218036651613,
+      "height": 0.6064500312770689,
+      "displayLength": 1.62065505947756,
+      "calls": 4,
+      "triangles": 13242,
+      "landmarks": {
+        "eye": [
+          180.65097982683162,
+          310.6212177774557
+        ],
+        "mouth": [
+          58.285182117381055,
+          357.6849861272444
+        ],
+        "gill": [
+          277.91610108306156,
+          335.7218942306763
+        ],
+        "pectoral": [
+          308.24608513070314,
+          373.37290891050725
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "barracuda",
+      "length": 1.808742181301117,
+      "height": 0.4412124538329306,
+      "displayLength": 2.4087355269383393,
+      "calls": 4,
+      "triangles": 10732,
+      "landmarks": {
+        "eye": [
+          217.57915656739954,
+          328.2357063462048
+        ],
+        "mouth": [
+          58.25666314358989,
+          369.40916500629976
+        ],
+        "gill": [
+          285.60420331013813,
+          354.1924973927707
+        ],
+        "pectoral": [
+          324.0915648619308,
+          359.56298560930634
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "wahoo",
+      "length": 1.7999999084472658,
+      "height": 0.40555284917354584,
+      "displayLength": 2.3450855499239527,
+      "calls": 4,
+      "triangles": 10120,
+      "landmarks": {
+        "eye": [
+          193.97484577377992,
+          322.19722835563005
+        ],
+        "mouth": [
+          59.81398180714841,
+          346.42094387342627
+        ],
+        "gill": [
+          274.09970699199823,
+          338.0363720183934
+        ],
+        "pectoral": [
+          300.1859940331011,
+          344.5575152072188
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "swordfish",
+      "length": 1.78894610786438,
+      "height": 0.5396526819160441,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 9348,
+      "landmarks": {
+        "eye": [
+          396.5810084574324,
+          343.43203024537854
+        ],
+        "mouth": [
+          323.313353753872,
+          387.5690781155685
+        ],
+        "gill": [
+          454.8422221241734,
+          373.44491231901725
+        ],
+        "pectoral": [
+          479.5588654387829,
+          401.6923814729796
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "marlin",
+      "length": 1.7942435302734376,
+      "height": 0.6120224689881204,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 11204,
+      "landmarks": {
+        "eye": [
+          250.359609511264,
+          341.79467039928386
+        ],
+        "mouth": [
+          183.43759030147422,
+          378.4639401443854
+        ],
+        "gill": [
+          301.69607121870956,
+          359.21265951748984
+        ],
+        "pectoral": [
+          341.1152782268455,
+          371.1299142167996
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "amberjack",
+      "length": 1.8074768342971803,
+      "height": 0.6521412900193588,
+      "displayLength": 2.326324061789332,
+      "calls": 4,
+      "triangles": 13232,
+      "landmarks": {
+        "eye": [
+          139.34807962979644,
+          330.8301345065735
+        ],
+        "mouth": [
+          58.26146836732864,
+          368.0862373674033
+        ],
+        "gill": [
+          258.7859589451035,
+          349.45818593698834
+        ],
+        "pectoral": [
+          299.3284109791497,
+          379.0438644678128
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "bluefin_tuna",
+      "length": 1.8044492163658143,
+      "height": 0.683793919391207,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 13656,
+      "landmarks": {
+        "eye": [
+          161.15946804761109,
+          313.6986475407195
+        ],
+        "mouth": [
+          58.272924512154006,
+          351.5422490804668
+        ],
+        "gill": [
+          268.7777443196467,
+          339.71548232724075
+        ],
+        "pectoral": [
+          306.62134585939395,
+          358.6372830971144
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "oarfish",
+      "length": 1.822844759464264,
+      "height": 0.4161715507507324,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 9436,
+      "landmarks": {
+        "eye": [
+          110.503098628476,
+          325.88857716658674
+        ],
+        "mouth": [
+          63.00139662019479,
+          344.8894272500461
+        ],
+        "gill": [
+          161.46065483475115,
+          341.4352658535207
+        ],
+        "pectoral": [
+          167.5056488788541,
+          371.6636216769724
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "pink_dolphin",
+      "length": 1.8029138007164003,
+      "height": 0.6521412911225747,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 11862,
+      "landmarks": {
+        "eye": [
+          234.23876283683262,
+          350.7761570556449
+        ],
+        "mouth": [
+          58.27874592915515,
+          387.93486249709326
+        ],
+        "gill": [
+          299.81375432887137,
+          384.65645522552154
+        ],
+        "pectoral": [
+          329.32284280331896,
+          416.3511485476836
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "orca",
+      "length": 1.7999999084472658,
+      "height": 0.8314370916419669,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 12492,
+      "landmarks": {
+        "eye": [
+          174.18255905280648,
+          360.07508403883185
+        ],
+        "mouth": [
+          66.37283928360625,
+          397.43451451045934
+        ],
+        "gill": [
+          302.2739941393023,
+          400.63680038762175
+        ],
+        "pectoral": [
+          339.63342461092975,
+          420.9176585620167
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "sperm_whale",
+      "length": 1.7999999084472658,
+      "height": 0.53327248974321,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 12436,
+      "landmarks": {
+        "eye": [
+          314.1171375988186,
+          335.07693252159504
+        ],
+        "mouth": [
+          137.0451285924705,
+          389.5603638641942
+        ],
+        "gill": [
+          355.95256829810717,
+          356.48064789595855
+        ],
+        "pectoral": [
+          387.0857127387636,
+          400.26265012282636
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "great_white_shark",
+      "length": 1.7999999084472658,
+      "height": 0.6169994608108804,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 13638,
+      "landmarks": {
+        "eye": [
+          180.42684508469296,
+          326.6130784101056
+        ],
+        "mouth": [
+          115.39455606269401,
+          390.57908166358465
+        ],
+        "gill": [
+          329.68028124754386,
+          355.3985084456368
+        ],
+        "pectoral": [
+          370.19228330809085,
+          414.0339399994176
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    },
+    {
+      "id": "megalodon",
+      "length": 1.7999999084472658,
+      "height": 0.5185552653564444,
+      "displayLength": 4,
+      "calls": 4,
+      "triangles": 13176,
+      "landmarks": {
+        "eye": [
+          173.09313042596668,
+          317.2844614545715
+        ],
+        "mouth": [
+          124.610556531444,
+          381.3190361401098
+        ],
+        "gill": [
+          326.775423956938,
+          353.8758918871365
+        ],
+        "pectoral": [
+          378.0025694196282,
+          393.2110367449683
+        ]
+      },
+      "headFixed": true,
+      "maxBoneAngle": 0
+    }
+  ],
+  "performance": [
+    {
+      "id": "mackerel",
+      "low": false,
+      "before": {
+        "frames": {
+          "median": 16.699999999720603,
+          "p95": 17.800000000279397
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.5
+        },
+        "calls": 15,
+        "triangles": 12848,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 18.200000000186265
+        },
+        "cpu": {
+          "median": 0.39999999990686774,
+          "p95": 0.7000000001862645
+        },
+        "calls": 14,
+        "triangles": 54120,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 0.9940119760701112,
+      "p95Ratio": 1.0224719101067747
+    },
+    {
+      "id": "mackerel",
+      "low": true,
+      "before": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 18
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.5
+        },
+        "calls": 15,
+        "triangles": 3936,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.699999999720603,
+          "p95": 18.100000000093132
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.6000000000931323
+        },
+        "calls": 14,
+        "triangles": 9256,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1.0060240963630669,
+      "p95Ratio": 1.0055555555607296
+    },
+    {
+      "id": "clownfish",
+      "low": false,
+      "before": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 18
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.7000000001862645
+        },
+        "calls": 15,
+        "triangles": 12848,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 18.100000000093132
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.6999999997206032
+        },
+        "calls": 14,
+        "triangles": 54288,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1,
+      "p95Ratio": 1.0055555555607296
+    },
+    {
+      "id": "clownfish",
+      "low": true,
+      "before": {
+        "frames": {
+          "median": 16.699999999720603,
+          "p95": 18
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.5
+        },
+        "calls": 15,
+        "triangles": 3936,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.700000000186265,
+          "p95": 17.800000000279397
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.5
+        },
+        "calls": 14,
+        "triangles": 9512,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1.000000000027884,
+      "p95Ratio": 0.988888888904411
+    },
+    {
+      "id": "marlin",
+      "low": false,
+      "before": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 18.100000000093132
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.5
+        },
+        "calls": 16,
+        "triangles": 13280,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 18
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.5
+        },
+        "calls": 15,
+        "triangles": 44536,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1,
+      "p95Ratio": 0.99447513811643
+    },
+    {
+      "id": "marlin",
+      "low": true,
+      "before": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 17.899999999906868
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.599999999627471
+        },
+        "calls": 16,
+        "triangles": 4224,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 17.899999999906868
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.6000000000931323
+        },
+        "calls": 15,
+        "triangles": 7752,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1,
+      "p95Ratio": 1
+    },
+    {
+      "id": "sunfish",
+      "low": false,
+      "before": {
+        "frames": {
+          "median": 16.699999999720603,
+          "p95": 17.700000000186265
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.5
+        },
+        "calls": 16,
+        "triangles": 13072,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 17.899999999906868
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.6000000000931323
+        },
+        "calls": 16,
+        "triangles": 57552,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 0.9940119760701112,
+      "p95Ratio": 1.0112994350123445
+    },
+    {
+      "id": "sunfish",
+      "low": true,
+      "before": {
+        "frames": {
+          "median": 16.699999999720603,
+          "p95": 17.899999999906868
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.5
+        },
+        "calls": 16,
+        "triangles": 4080,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.699999999720603,
+          "p95": 18
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.6999999997206032
+        },
+        "calls": 16,
+        "triangles": 8800,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1,
+      "p95Ratio": 1.005586592184003
+    },
+    {
+      "id": "oarfish",
+      "low": false,
+      "before": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 18
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.6999999997206032
+        },
+        "calls": 15,
+        "triangles": 4704,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.700000000186265,
+          "p95": 17.799999999813735
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.5
+        },
+        "calls": 13,
+        "triangles": 34928,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1.0060240963911187,
+      "p95Ratio": 0.9888888888785409
+    },
+    {
+      "id": "oarfish",
+      "low": true,
+      "before": {
+        "frames": {
+          "median": 16.699999999720603,
+          "p95": 17.799999999813735
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.5
+        },
+        "calls": 15,
+        "triangles": 2632,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.700000000186265,
+          "p95": 17.700000000186265
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.40000000037252903
+        },
+        "calls": 13,
+        "triangles": 7472,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1.000000000027884,
+      "p95Ratio": 0.99438202249278
+    },
+    {
+      "id": "orca",
+      "low": false,
+      "before": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 17.899999999906868
+        },
+        "cpu": {
+          "median": 0.2999999998137355,
+          "p95": 0.5
+        },
+        "calls": 14,
+        "triangles": 11888,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.699999999720603,
+          "p95": 17.800000000279397
+        },
+        "cpu": {
+          "median": 0.3000000002793968,
+          "p95": 0.6000000000931323
+        },
+        "calls": 14,
+        "triangles": 48248,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1.0060240963630669,
+      "p95Ratio": 0.9944134078420117
+    },
+    {
+      "id": "orca",
+      "low": true,
+      "before": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 17.899999999906868
+        },
+        "cpu": {
+          "median": 0.39999999990686774,
+          "p95": 0.6000000000931323
+        },
+        "calls": 14,
+        "triangles": 3456,
+        "gpu": "WebKit WebGL"
+      },
+      "after": {
+        "frames": {
+          "median": 16.600000000093132,
+          "p95": 18.100000000093132
+        },
+        "cpu": {
+          "median": 0.39999999990686774,
+          "p95": 0.8000000002793968
+        },
+        "calls": 14,
+        "triangles": 7560,
+        "gpu": "WebKit WebGL"
+      },
+      "medianRatio": 1,
+      "p95Ratio": 1.0111731843680059
+    }
+  ],
+  "protectedFreshwater": [
+    {
+      "path": "apps/client/public/assets/starter/models/fish_concept_07.glb",
+      "unchanged": true,
+      "hash": "115D8D861C45C50E883529D791A5F11F63844B2E4F106B0FB90734847F2840E0"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_concept_07.png",
+      "unchanged": true,
+      "hash": "C8EBCC7CD9AB3AA922B891ED7ECEEAA4DD8683C1027ECEFBCB5163CEA87D595D"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_concept_08.glb",
+      "unchanged": true,
+      "hash": "E0189F7392C05C115859601A03B29ABD33A9665107F5DBAFC89D3BA74269F2BE"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_concept_08.png",
+      "unchanged": true,
+      "hash": "6865C705563691FD38E8A0D4B05E7E0198CFABB1BC348B1AD8AD74AFC40BAF70"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_concept_10.glb",
+      "unchanged": true,
+      "hash": "1A7DB14CD0BA2FD7D21363297D2916ADC88E6655C47F3ED9D360F5EEE37352E9"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_concept_10.png",
+      "unchanged": true,
+      "hash": "3DA6B6E7CEA4F67BEE30EFF67B30DDCAAA1165EA99DE9D2044B22BB8E8B4C21F"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_concept_12.glb",
+      "unchanged": true,
+      "hash": "9F8F018FF055E7BF05BAB50D2F9140CE0C2A409748CAD4EBA4673B7E7B3E6BB2"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_concept_12.png",
+      "unchanged": true,
+      "hash": "80865B19F70B1546231F1CC0569E9E39F0637A045E34782F9511CBB383C4DD25"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_concept_13.glb",
+      "unchanged": true,
+      "hash": "29456CAF33D82533341DAB895379A5E45B6A246D6FE390D5645184A7ECEF04E0"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_concept_13.png",
+      "unchanged": true,
+      "hash": "A37407191412BA0986629BED4F23A75C9725BA5040B0A59CF7750233D420B1E1"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_concept_09.glb",
+      "unchanged": true,
+      "hash": "41977ECAA91694DDCF0FE41C65F6212BA06E822BCF059FDE0669833D669EF833"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_concept_09.png",
+      "unchanged": true,
+      "hash": "8FEF627FF176D8C595784166D3F0EC3606A6D0855C5FFA7F5D7E7CED92E53104"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_tilapia.glb",
+      "unchanged": true,
+      "hash": "8EEB4286883C2C10EC22EAB676CCA5EA7D523E08C037BB61B7CB75F808F1CE5C"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_tilapia.png",
+      "unchanged": true,
+      "hash": "36F8A6F577350C415A5F9208591046F3BA52AA662DDBF1AAFB4007907F632FA5"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_grasscarp.glb",
+      "unchanged": true,
+      "hash": "4CB5074F6E7475A973053DE66C4EACE102EE0D01617F78B7774366410B535E9C"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_grasscarp.png",
+      "unchanged": true,
+      "hash": "0FD484B52CF2DE1670D390846B077E44D2038C915408CBB7F4C4B9BCD3563815"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_bigheadcarp.glb",
+      "unchanged": true,
+      "hash": "8620114CAE5314771D2E1DEDA80DECFF2D508E7E7C5C5E209C03EB399E8D0401"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_bigheadcarp.png",
+      "unchanged": true,
+      "hash": "4EDC0ABB0195B0696168519E0E01CEC40C70D4B291EB0FA5EFDED70F021F4333"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_blackcarp.glb",
+      "unchanged": true,
+      "hash": "386278F6F4E0BE1C7A654FF5B98B147EFFA151712217BC9338301E8998C8C3DA"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_blackcarp.png",
+      "unchanged": true,
+      "hash": "6994436331AE374138D1C3BEAEFAB29997B845BC92E8F8E7EA85F0B6F7972CDB"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_snakehead.glb",
+      "unchanged": true,
+      "hash": "2DC94605012C31DD73A6C6EBC035FED3F75D3216D53C187764741EDBABCBAA6F"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_snakehead.png",
+      "unchanged": true,
+      "hash": "090E1385F6E2B67CBCECF9206859E6CE6C1D10C0AEAE55BAA4597C1087FCA5ED"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_giantcatfish.glb",
+      "unchanged": true,
+      "hash": "863C3B626275E706F7E888587DC2DBDDC1F40B6E17367B8903D993F815269FF8"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_giantcatfish.png",
+      "unchanged": true,
+      "hash": "E77EEE5EE680BA181C75BDEB7401532952A69BC1FCED3AAF0D3A5F1FDFDD09BD"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_arapaima.glb",
+      "unchanged": true,
+      "hash": "3C4BA58ACD12F8956B0220DB9A1A19EE4B653CDF14222083A276E6CF35749A88"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_arapaima.png",
+      "unchanged": true,
+      "hash": "92BDC21C90F180EB6405D82B7FFA9EA2FD32A92CCEE04609E7D36D0911AB2E87"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_marbled_eel.glb",
+      "unchanged": true,
+      "hash": "BF5C0BFAA68A7AE2E5A46E0507121BDCC27E6003B4D1E89471B6603AFCE29AAA"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_marbled_eel.png",
+      "unchanged": true,
+      "hash": "0A9316CD76EDFAC60F79FA54178012C3B2FB41B5D8773D4118193AE07FE95865"
+    },
+    {
+      "path": "apps/client/public/assets/starter/models/fish_extra_sturgeon.glb",
+      "unchanged": true,
+      "hash": "C344DCAF90575DB237EC4A76F28597869B02CBE461E04EA44ABBDBCBD0097EEA"
+    },
+    {
+      "path": "apps/client/public/assets/starter/thumbnails/fish_extra_sturgeon.png",
+      "unchanged": true,
+      "hash": "FAD08FAEBB3BB14B1B874D3B619E9FFE5CA17A8F62D6E7F8DE68F46ECD24CA59"
+    }
+  ],
+  "errors": [],
+  "silhouettes": [
+    {
+      "id": "mackerel",
+      "silhouetteIoU": 0.9843740957231322,
+      "lowSilhouetteIoU": 0.9735255363638967,
+      "meanLandmarkError": 0.002305663771202184,
+      "passed": true
+    },
+    {
+      "id": "herring",
+      "silhouetteIoU": 0.9798715897638295,
+      "lowSilhouetteIoU": 0.9846822968800666,
+      "meanLandmarkError": 0.004413245580167378,
+      "passed": true
+    },
+    {
+      "id": "anchovy",
+      "silhouetteIoU": 0.9582393053375197,
+      "lowSilhouetteIoU": 0.9620745980865357,
+      "meanLandmarkError": 0.007416197307509256,
+      "passed": true
+    },
+    {
+      "id": "mullet",
+      "silhouetteIoU": 0.9809373636120458,
+      "lowSilhouetteIoU": 0.9627488493317806,
+      "meanLandmarkError": 0.001849810212519262,
+      "passed": true
+    },
+    {
+      "id": "clownfish",
+      "silhouetteIoU": 0.9936861986076858,
+      "lowSilhouetteIoU": 0.9881805686062856,
+      "meanLandmarkError": 0.0008310277799654402,
+      "passed": true
+    },
+    {
+      "id": "seabass",
+      "silhouetteIoU": 0.9825547136794615,
+      "lowSilhouetteIoU": 0.9434796502338553,
+      "meanLandmarkError": 0.0010807620991149715,
+      "passed": true
+    },
+    {
+      "id": "tuna",
+      "silhouetteIoU": 0.9794089675691239,
+      "lowSilhouetteIoU": 0.949726766565851,
+      "meanLandmarkError": 0.0011296595527355382,
+      "passed": true
+    },
+    {
+      "id": "butterflyfish",
+      "silhouetteIoU": 0.9924962917720966,
+      "lowSilhouetteIoU": 0.9656480505795574,
+      "meanLandmarkError": 0.00047053959219488787,
+      "passed": true
+    },
+    {
+      "id": "sunfish",
+      "silhouetteIoU": 0.9935078318219291,
+      "lowSilhouetteIoU": 0.9910786866015662,
+      "meanLandmarkError": 0.000563718627608337,
+      "passed": true
+    },
+    {
+      "id": "sardine",
+      "silhouetteIoU": 0.9880856638283407,
+      "lowSilhouetteIoU": 0.9807843040188774,
+      "meanLandmarkError": 0.001524159981191113,
+      "passed": true
+    },
+    {
+      "id": "whiting",
+      "silhouetteIoU": 0.979483363452748,
+      "lowSilhouetteIoU": 0.9437896645512239,
+      "meanLandmarkError": 0.0015567187588358753,
+      "passed": true
+    },
+    {
+      "id": "snapper",
+      "silhouetteIoU": 0.9855063279106171,
+      "lowSilhouetteIoU": 0.9717819118990129,
+      "meanLandmarkError": 0.00036432478497935763,
+      "passed": true
+    },
+    {
+      "id": "grouper",
+      "silhouetteIoU": 0.9875508950564515,
+      "lowSilhouetteIoU": 0.9820238208068746,
+      "meanLandmarkError": 0.0008319132667792112,
+      "passed": true
+    },
+    {
+      "id": "barracuda",
+      "silhouetteIoU": 0.9667655421771334,
+      "lowSilhouetteIoU": 0.9507651421722743,
+      "meanLandmarkError": 0.0036871495737706996,
+      "passed": true
+    },
+    {
+      "id": "wahoo",
+      "silhouetteIoU": 0.9752506934072968,
+      "lowSilhouetteIoU": 0.9640143701005304,
+      "meanLandmarkError": 0.001306640842766862,
+      "passed": true
+    },
+    {
+      "id": "swordfish",
+      "silhouetteIoU": 0.8725114155251141,
+      "lowSilhouetteIoU": 0.7011817981002871,
+      "meanLandmarkError": 0.015383901375874167,
+      "passed": false
+    },
+    {
+      "id": "marlin",
+      "silhouetteIoU": 0.9304254077364548,
+      "lowSilhouetteIoU": 0.8370359860506448,
+      "meanLandmarkError": 0.008221906569150575,
+      "passed": false
+    },
+    {
+      "id": "amberjack",
+      "silhouetteIoU": 0.9802701651760808,
+      "lowSilhouetteIoU": 0.9762782942603072,
+      "meanLandmarkError": 0.003076596695204002,
+      "passed": true
+    },
+    {
+      "id": "bluefin_tuna",
+      "silhouetteIoU": 0.9849866879403312,
+      "lowSilhouetteIoU": 0.9297756697149501,
+      "meanLandmarkError": 0.001960846235906,
+      "passed": true
+    },
+    {
+      "id": "oarfish",
+      "silhouetteIoU": 0.8789896473216203,
+      "lowSilhouetteIoU": 0.8657640314397848,
+      "meanLandmarkError": 0.012099250635412066,
+      "passed": false
+    },
+    {
+      "id": "pink_dolphin",
+      "silhouetteIoU": 0.8729417184980419,
+      "lowSilhouetteIoU": 0.8570292286453524,
+      "meanLandmarkError": 0.0009414574215550485,
+      "passed": false
+    },
+    {
+      "id": "orca",
+      "silhouetteIoU": 0.9278027741158938,
+      "lowSilhouetteIoU": 0.9280901907608425,
+      "meanLandmarkError": 0.00040888451498679896,
+      "passed": false
+    },
+    {
+      "id": "sperm_whale",
+      "silhouetteIoU": 0.7613359963614071,
+      "lowSilhouetteIoU": 0.7592200336533703,
+      "meanLandmarkError": 0.011911763636859753,
+      "passed": false
+    },
+    {
+      "id": "great_white_shark",
+      "silhouetteIoU": 0.981003636866248,
+      "lowSilhouetteIoU": 0.9811534340326985,
+      "meanLandmarkError": 0.0012114875696637149,
+      "passed": true
+    },
+    {
+      "id": "megalodon",
+      "silhouetteIoU": 0.9887190634999933,
+      "lowSilhouetteIoU": 0.9852923325915436,
+      "meanLandmarkError": 0.0010293053684802328,
+      "passed": true
+    }
+  ],
+  "silhouettePassed": false,
+  "assets": [
+    {
+      "model": "fish_concept_01",
+      "bytes": 1742968,
+      "thumbnailBytes": 24491,
+      "sha256": "d81cc52f0df537d59e9c2f71af1a37d86059cd1e3834f093113b18ca8ba1796d",
+      "lods": {
+        "high": {
+          "triangles": 13960,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2372,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_concept_02",
+      "bytes": 1031836,
+      "thumbnailBytes": 26977,
+      "sha256": "6f50ed2ae1848b02eae5ae285de4e5f025faad0cf1353731642e6a13ec365b84",
+      "lods": {
+        "high": {
+          "triangles": 14002,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2436,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_concept_03",
+      "bytes": 1905428,
+      "thumbnailBytes": 24161,
+      "sha256": "64f8c74cc2114ae2261cb9172316cfee9a0679a7a3459a1181e731b62de78f4b",
+      "lods": {
+        "high": {
+          "triangles": 13694,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2268,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_concept_04",
+      "bytes": 1955048,
+      "thumbnailBytes": 38721,
+      "sha256": "3d5d486446471acb8f32f3fa3ff564db0cb782497fce97c65d0d72c5a2b70bf5",
+      "lods": {
+        "high": {
+          "triangles": 14892,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2260,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_concept_05",
+      "bytes": 1408124,
+      "thumbnailBytes": 14392,
+      "sha256": "9e70d858e048e5e83d5e1087ebc4236ac0e294b8f32cd19c5bb424bd6059f09c",
+      "lods": {
+        "high": {
+          "triangles": 9570,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2192,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_concept_06",
+      "bytes": 1744504,
+      "thumbnailBytes": 21631,
+      "sha256": "439401ec986cfc69ef7101b21190e4c9fcc3d6627eb923201f2dbcdd7177d0ae",
+      "lods": {
+        "high": {
+          "triangles": 12624,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2288,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_concept_11",
+      "bytes": 1946336,
+      "thumbnailBytes": 27195,
+      "sha256": "15521ef1b06ef3f4b3fcaccc505aec94a83ee1762ca5403088fcc221c7315b23",
+      "lods": {
+        "high": {
+          "triangles": 13212,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2410,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_concept_14",
+      "bytes": 1890308,
+      "thumbnailBytes": 30614,
+      "sha256": "17c9895f882d5b0a5bf03124ae477308813e33ecb3147cb94137797e8e1f0b63",
+      "lods": {
+        "high": {
+          "triangles": 14388,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2200,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_concept_15",
+      "bytes": 1930144,
+      "thumbnailBytes": 25881,
+      "sha256": "1b5e6b4edc9fb64749c56d371616403235bff133e9f00311c7642c554a4047fd",
+      "lods": {
+        "high": {
+          "triangles": 14032,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2388,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_amberjack",
+      "bytes": 1869476,
+      "thumbnailBytes": 24129,
+      "sha256": "268ef8d51eee2f6d7edc7fd269057e943fbad26b9f0d085cdc292b6f764f3ee6",
+      "lods": {
+        "high": {
+          "triangles": 13232,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2240,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_bluefin_tuna",
+      "bytes": 1786504,
+      "thumbnailBytes": 24397,
+      "sha256": "37fa62c84ffab554ff7470eda5761f6e42c9c2677dd05f13bb7920ba10b1df32",
+      "lods": {
+        "high": {
+          "triangles": 13656,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2284,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_oarfish",
+      "bytes": 1600988,
+      "thumbnailBytes": 14589,
+      "sha256": "ebc79ebee063c63793ddf478877e6ce84119503ac9427a87b10c1294dc0c2091",
+      "lods": {
+        "high": {
+          "triangles": 9436,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2008,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_sardine",
+      "bytes": 1761532,
+      "thumbnailBytes": 21009,
+      "sha256": "3e563c5de1be3bcf5152bf14adc6c51d50f6213d2133e5ea2cb1503f20fa3c5f",
+      "lods": {
+        "high": {
+          "triangles": 12140,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2208,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_whiting",
+      "bytes": 1852876,
+      "thumbnailBytes": 20004,
+      "sha256": "4b7bf64220bf089f8d12b8079991e7d56b60453eb4aa3e0b9a601b48517c313f",
+      "lods": {
+        "high": {
+          "triangles": 11936,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2224,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_snapper",
+      "bytes": 1975568,
+      "thumbnailBytes": 27932,
+      "sha256": "a071f6556bc6428572323706a8aa7fd56e25541ae7ed42a01f1ab3e2c1a7079d",
+      "lods": {
+        "high": {
+          "triangles": 13692,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2372,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_grouper",
+      "bytes": 1958312,
+      "thumbnailBytes": 27224,
+      "sha256": "4e5a1d4aab77d64be366a0401f135d3272073d02866106ecbc94d50394f1ff06",
+      "lods": {
+        "high": {
+          "triangles": 13242,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2436,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_barracuda",
+      "bytes": 1624640,
+      "thumbnailBytes": 16599,
+      "sha256": "83f19caaeee17d7845d49d6a0b6605d7f96721b7d3c2a1e9d83250f8b5a55d08",
+      "lods": {
+        "high": {
+          "triangles": 10732,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2368,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_wahoo",
+      "bytes": 1547844,
+      "thumbnailBytes": 16081,
+      "sha256": "821e86afb291b1a3277ff4cc7d7b00d41baaeb27977479501f47fa0b81456b07",
+      "lods": {
+        "high": {
+          "triangles": 10120,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2236,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_swordfish",
+      "bytes": 1513128,
+      "thumbnailBytes": 14674,
+      "sha256": "b6f0ccd7eca9de2ed1383e5a9bd3ba918a2becc0b22bd71fb758e7282dee6fbe",
+      "lods": {
+        "high": {
+          "triangles": 9348,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 1856,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_marlin",
+      "bytes": 1672444,
+      "thumbnailBytes": 19107,
+      "sha256": "867f89b686f806c4e865c55d8d8b7e4e57471ff95cfd7efde9bd7be1d91fe1df",
+      "lods": {
+        "high": {
+          "triangles": 11204,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 1956,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_pink_dolphin",
+      "bytes": 1606284,
+      "thumbnailBytes": 17355,
+      "sha256": "9e625d1cf10438d5957c79359428ac31e910d5ff306b362c96037d67a4e8e19b",
+      "lods": {
+        "high": {
+          "triangles": 11862,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 1980,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_orca",
+      "bytes": 1511548,
+      "thumbnailBytes": 24054,
+      "sha256": "487585b46888c6fd6946fd8d37606ae4729ea61ef5917a421a1b726479dfb4f7",
+      "lods": {
+        "high": {
+          "triangles": 12492,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 1948,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_sperm_whale",
+      "bytes": 1504980,
+      "thumbnailBytes": 19747,
+      "sha256": "c36582a5f85465f3dcaead5c2473847c7de4089ea01c0d4f806bf30a41975aab",
+      "lods": {
+        "high": {
+          "triangles": 12436,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2320,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_great_white_shark",
+      "bytes": 1750184,
+      "thumbnailBytes": 22145,
+      "sha256": "25c3b01d7c138897f5c6374a0407e9b8e0a886d5e422367af993011e2cc340c2",
+      "lods": {
+        "high": {
+          "triangles": 13638,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2592,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "model": "fish_extra_megalodon",
+      "bytes": 1695992,
+      "thumbnailBytes": 21519,
+      "sha256": "7bd87aa8d03c8b3e06ff0f8c90ec49a837693ab0b6e2d08abacc3947979bd772",
+      "lods": {
+        "high": {
+          "triangles": 13176,
+          "drawCalls": 4
+        },
+        "low": {
+          "triangles": 2688,
+          "drawCalls": 4
+        }
+      }
+    }
+  ],
+  "totalSeaBytes": 43351624,
+  "budgetPassed": true,
+  "performancePassed": true,
+  "freshwaterUnchanged": true,
+  "passed": false
+}
